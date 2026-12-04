@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2
+
+- The family list (`family.py`) knows the newest Paragon app: PR7-H (batch renamer and media manager),
+  so links between the apps and the PR7-U offer find it.
+
 ## 0.2.1
 
 - The Linux (PR7-OS) support of 0.2.0, released: two of its tests check cron scripts by their executable bit,
